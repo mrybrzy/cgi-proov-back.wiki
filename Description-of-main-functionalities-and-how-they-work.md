@@ -23,7 +23,8 @@ Movies are always sorted by IMDb rating that is received from API request and us
 
 
 # Seats
-Every seat has seat id which is unique, movie id where it belongs, seat number, client who has booked it in case it is booked and boolean value is booked.
+Every seat has seat id which is unique, movie id where it belongs, seat number, client who has booked it in case it is booked and boolean value is booked. Seats are generated automatically and the amount of booked seats is random in range of 10% and 60 %.
+
 ## Seats recommendation
 To get recommended seats, code takes in requested tickets amount and creates combinations of all seats regardless booked or not, finds the middle one that means that it is in the centre of the room, sums the numbers of the seats in this combination to get the middle value that will be ideal when searching for the available seats combination.
 
@@ -66,7 +67,7 @@ and I want to calculate percentage for movie thats genres are comedy, drama and 
 
 
 # Api
-I receive IMDb rating by making api request. Request is made by movie name and inserted as value of the movie
+I receive IMDb rating by making api request. Request is made by movie name and inserted as rating value of the movie
 
 # Docker
 I have database tables and values inserted to docker container, there is no need to install anything
