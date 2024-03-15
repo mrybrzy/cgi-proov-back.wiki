@@ -6,6 +6,8 @@ Best seats are recommended to user automatically, best seat is considered to be 
 Application has docker container that must be put to work before starting the application itself (detailed instructions in Readme).
 It already has all the information so application can be used right away.
 
+You are welcome to register user and have whole experience of choosing what to watch and booking tickets
+
 # Movie
 Every movie has movie id which is unique, name, genre(s), age limit, language, start time, run time, price 7 by default, description, image, recommendation that is calculated based on user watch history and rating that comes from api request.
 ## Filtered search
