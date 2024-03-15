@@ -66,6 +66,9 @@ and I want to calculate percentage for movie thats genres are comedy, drama and 
 # Api
 I receive IMDb rating by making api request. Request is made by movie name and inserted as value of the movie
 
+# Docker
+I have database tables and values inserted to docker container, there is no need to install anything
+
 
 
 
