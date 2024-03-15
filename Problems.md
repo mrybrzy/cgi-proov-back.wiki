@@ -13,3 +13,10 @@ I feel like their is easier and more logical way to save recommendations and rat
 
 ## My feelings
 I enjoyed doing this project, new ideas were coming to my head all the time and I tried to bring to life the most of them.
+
+## Requests
+I am not sure whether to use @RequestParam or @PathVariable so I left it how it is to avoid big changes in code because I noticed it too late.
+
+## API
+The code is not ideal and I know it, but it works and I did not have enough time to make it right.
+ 
